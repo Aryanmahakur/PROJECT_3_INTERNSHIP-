@@ -1,0 +1,92 @@
+
+
+
+PHASE 2: DATA PREPROCESSING
+---------------------------
+Step 5: Text Cleaning
+Step 6: Text Normalization
+Step 7: Stopword Removal
+Step 8: Tokenization
+Step 9: Duplicate Resume Removal
+Step 10: Resume Text Validation
+
+PHASE 3: INFORMATION EXTRACTION
+-------------------------------
+Step 11: Resume Section Extraction
+Step 12: Skill Extraction
+Step 13: Education Extraction
+Step 14: Experience Extraction
+Step 15: Project and Certification Extraction
+Step 16: Job Description Information Extraction
+
+PHASE 4: FEATURE ENGINEERING
+----------------------------
+Step 17: TF-IDF Feature Extraction
+Step 18: Skill-Based Feature Engineering
+Step 19: Experience Feature Engineering
+Step 20: Education and Qualification Features
+Step 21: Semantic Embedding Generation
+
+PHASE 5: MODEL DEVELOPMENT
+--------------------------
+Step 22: TF-IDF-Based Matching Model
+Step 23: Cosine Similarity Calculation
+Step 24: Sentence Transformer Model
+Step 25: Semantic Similarity Calculation
+Step 26: Hybrid Matching Model
+Step 27: Weighted Compatibility Score Calculation
+
+PHASE 6: MODEL TRAINING AND EVALUATION
+--------------------------------------
+Step 28: Create JD-Resume Matching Dataset
+Step 29: Generate or Collect Relevance Labels
+Step 30: Train-Test Split
+Step 31: Supervised Ranking Model Training
+Step 32: Model Evaluation
+Step 33: Hyperparameter Tuning
+Step 34: Final Model Selection
+
+PHASE 7: RANKING AND EXPLAINABILITY
+-----------------------------------
+Step 35: Candidate Ranking
+Step 36: Matched Skills Identification
+Step 37: Missing Skills Identification
+Step 38: Compatibility Score Explanation
+Step 39: Candidate Comparison
+
+PHASE 8: APPLICATION DEVELOPMENT
+--------------------------------
+Step 40: Resume PDF Upload
+Step 41: Job Description Input
+Step 42: Resume Processing Pipeline
+Step 43: Model Integration
+Step 44: Candidate Ranking Dashboard
+Step 45: Results Visualization
+
+PHASE 9: TESTING AND DEPLOYMENT
+-------------------------------
+Step 46: Functional Testing
+Step 47: Model Performance Testing
+Step 48: Edge Case Testing
+Step 49: Application Deployment
+Step 50: Documentation and GitHub Setup
+
+====================================
+FINAL OUTPUT:
+JD + MULTIPLE RESUMES
+        |
+        v
+RESUME-JD MATCHING
+        |
+        v
+COMPATIBILITY SCORES
+        |
+        v
+CANDIDATE RANKING
+        |
+        v
+MATCHED / MISSING SKILLS
+        |
+        v
+EXPLAINABLE RESULTS
+====================================
