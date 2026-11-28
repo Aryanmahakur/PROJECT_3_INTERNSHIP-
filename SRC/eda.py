@@ -276,6 +276,6 @@ category_word_stats.to_csv("Data/category_word_statistics.csv")
 
 print("\nEDA files saved successfully!")
 print("1. Data/resumes_with_eda_features.csv")
-print("2. Data/category_word_statistics.csv")h
+print("2. Data/category_word_statistics.csv")
 
 print("\nEDA COMPLETED!")
